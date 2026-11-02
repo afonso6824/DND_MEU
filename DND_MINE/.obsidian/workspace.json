@@ -4,347 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "44babec5791fbafb",
+        "id": "6c360ab9dcdf8a0a",
         "type": "tabs",
         "children": [
           {
-            "id": "d982de93af0f1172",
+            "id": "39962e6ba0073a0c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "base.md",
+                "file": "CAMPAIGN/z proximos passos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "base"
-            }
-          },
-          {
-            "id": "5d5caeec6e77a48a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Deuses/Guerra.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Guerra"
-            }
-          },
-          {
-            "id": "bfff2ebcbc239d39",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Deuses/Entidades.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Entidades"
-            }
-          },
-          {
-            "id": "1ff1e277441ebbb8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "base.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "base"
-            }
-          },
-          {
-            "id": "ecbb9de61f746336",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "base.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "base"
-            }
-          },
-          {
-            "id": "706501c3343e613d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Dawn War/Dawn War.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Dawn War"
-            }
-          },
-          {
-            "id": "0dad7890fe7777f5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Genesis 2.0.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Genesis 2.0"
-            }
-          },
-          {
-            "id": "4eab379a4c54711b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Genesis 2.0.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Genesis 2.0"
-            }
-          },
-          {
-            "id": "53b6f9f28de01ff2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Untitled"
-            }
-          },
-          {
-            "id": "8e5a98dea722de56",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Genesis 2.0.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Genesis 2.0"
-            }
-          },
-          {
-            "id": "e7c3ff9d19da5d23",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Guerra.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Guerra"
-            }
-          },
-          {
-            "id": "00381c0238159ac2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/pos guerra.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "pos guerra"
-            }
-          },
-          {
-            "id": "9203be80b7d85811",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/sangue estigio.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "sangue estigio"
-            }
-          },
-          {
-            "id": "46f7ebf41830379a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Medula Radiante.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Medula Radiante"
-            }
-          },
-          {
-            "id": "26260c6b5d137006",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Cinza de Shakar.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cinza de Shakar"
-            }
-          },
-          {
-            "id": "5c74a6e90e1d56c2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Ferro-Bravio.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ferro-Bravio"
-            }
-          },
-          {
-            "id": "468bc27c77e9f8a3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Chumbo Órfão.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Chumbo Órfão"
-            }
-          },
-          {
-            "id": "ad0d57b86b3f34d6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Genesis 2.0/Lotus de Vidro.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lotus de Vidro"
-            }
-          },
-          {
-            "id": "28296521584ce84b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Untitled"
-            }
-          },
-          {
-            "id": "56978b9a89133f3a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled 1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Untitled 1"
-            }
-          },
-          {
-            "id": "f0c6608f8fa474b2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CAMPAIGN/Regime Politico.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Regime Politico"
-            }
-          },
-          {
-            "id": "cf06cc491da80bda",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TO_REVIEW/IN_REVIEW.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "IN_REVIEW"
-            }
-          },
-          {
-            "id": "860ddb428c94e1be",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TO_REVIEW/IN_REVIEW.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "IN_REVIEW"
-            }
-          },
-          {
-            "id": "40a735814bfde323",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TO_REVIEW/IN_REVIEW.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "IN_REVIEW"
+              "title": "z proximos passos"
             }
           }
-        ],
-        "currentTab": 23
+        ]
       }
     ],
     "direction": "vertical"
@@ -508,34 +185,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "40a735814bfde323",
+  "active": "39962e6ba0073a0c",
   "lastOpenFiles": [
+    "CAMPAIGN/Players hist/Gui.md",
+    "CAMPAIGN/Players hist/Kit.md",
     "CAMPAIGN/z proximos passos.md",
+    "CAMPAIGN/Players hist/Khaoutis.md",
+    "CAMPAIGN/Thyria.md",
+    "CAMPAIGN/Players hist",
+    "base.md",
+    "TO_REVIEW/IN_REVIEW.md",
     "CAMPAIGN/Regime Politico.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "CAMPAIGN/Genesis 2.0/Lotus de Vidro.md",
+    "CAMPAIGN/Genesis 2.0/Chumbo Órfão.md",
+    "CAMPAIGN/Genesis 2.0/Ferro-Bravio.md",
+    "CAMPAIGN/Genesis 2.0/Cinza de Shakar.md",
+    "CAMPAIGN/Genesis 2.0/Medula Radiante.md",
+    "CAMPAIGN/Genesis 2.0/sangue estigio.md",
+    "CAMPAIGN/Genesis 2.0/pos guerra.md",
+    "CAMPAIGN/Genesis 2.0/Guerra.md",
+    "CAMPAIGN/Genesis 2.0/Genesis 2.0.md",
+    "CAMPAIGN/Dawn War/Dawn War.md",
+    "Deuses/Entidades.md",
+    "Deuses/Guerra.md",
     "CAMPAIGN/Funcinamento Geral.md",
     "CAMPAIGN/Lugares - Pontos de Interesse/Antros de Jogo e Casas de Penhores.md",
-    "TO_REVIEW/IN_REVIEW.md",
     "CAMPAIGN/Lugares - Pontos de Interesse/Casas de Impressão.md",
     "CAMPAIGN/Lugares - Pontos de Interesse/Pedreiras de Punição.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Estações de Estafetas e Correio Oficial.md",
-    "TO_REVIEW/Campanha 1 - Problem-History.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Portos, Docas e Alfândegas Fluviais.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Banhos Públicos e Termas.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Guildas de Aventureiros.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Orfanatos e Escolas.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Teatros, Coliseus e Entretenimento.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Fornos Crematórios Comunitários.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Cemitérios e Catacumbas.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Tanoarias e Oficinas  -- Comercio.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Lojas de Itens Mágicos Brilhantes.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Sedes de Ordens de Paladinos ou Clérigos.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Academias de Magia.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Ruínas do \"Primeiro Acordo\".md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Antros de Cinza (Capitais e Submundo).md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Templos \"Ansiosos\" (Sobreviventes).md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Igrejas e Templos Silenciosos ou em Ruínas.md",
-    "CAMPAIGN/Lugares - Pontos de Interesse/Pilares de Condução e Obeliscos.md",
-    "L.md",
     "Pasted image 20260903223452.png",
     "CAMPAIGN/Lugares - Pontos de Interesse",
     "Pasted image 20260629121246.png",
@@ -547,7 +225,6 @@
     "Ideias/Regras da magia - mundo",
     "Untitled",
     "Ideias",
-    "TO_REVIEW",
-    "estes"
+    "TO_REVIEW"
   ]
 }

@@ -1,0 +1,11 @@
+**Thyria** é um orbe fraturado e decadente, marcado pelo maior e mais audacioso crime da história mortal: **o Deicídio** . Antigamente abençoada e regulada pelo Mar Astral e pelas divindades do panteão, Thyria é hoje um mundo isolado do cosmos, onde o céu perdeu a sua luz divina e a própria realidade é mantida à força através da exploração industrial dos deuses .
+
+
+
+### **Os Pilares de Thyria**
+
+- **A Trama Fraturada & Magia Selvagem:** Com a morte de Mystra e a queda dos deuses, o filtro regulador do arcano destruiu-se [4, 5]. A magia em Thyria deixou de ser uma arte pura e tornou-se numa força instável, radioativa e imprevisível, gerando surtos de _Magia Selvagem_, mutações e zonas de estática antimágica [3, 5].
+- **O Império de Aethelgard:** No coração geopolítico do planeta ergue-se Aethelgard, uma megalópole monumental de obsidiana e mármore branco [5]. Governada com mão de ferro pelo Círculo de Ébano e protegida pela Inquisição de Ferro, a capital funciona à custa do **Reator Divino** — uma vasta masmorra subterrânea onde as poucas divindades sobreviventes são mantidas acorrentadas e "ordenhadas" para produzir a medicina (_Água de Sangue_) e a tecnologia que sustentam o império [3, 4, 5].
+- **Cicatrizes e Cidades-Santuário:** O continente é cortado por feridas geográficas colossais, como o **Vale de Shara-Kesh** (o ponto de eclosão do Deicídio, rico em minérios arcanos ilícitos) [5]. Espalhadas pela natureza selvagem erguem-se as **Cidades-Santuário**, metrópoles milenares de basalto e bronze totalmente intactas, mas desprovidas de vida [5].
+- **A Periferia Abandonada:** Longe do brilho e do controlo estrito da capital, províncias agrícolas pacatas como o **Vale de Seara Alta** tentam sobreviver ao racionamento imposto pela Inquisição [3, 5], servindo de berço para rotas clandestinas do **Sindicato dos Contrabandistas** e reuniões de cultos proscritos [3, 4, 5].
+- **O Silêncio Cósmico:** Sem juízes no pós-vida para guiarem as almas, o ciclo da morte em Thyria quebrou-se [4, 5]. Enquanto os mortais tentam controlar o mundo com burocracia e chumbo, os selos arcanos que protegiam o planeta de horrores do Vazio e de entidades do Vazio começam a enferrujar em segredo [3, 5].
