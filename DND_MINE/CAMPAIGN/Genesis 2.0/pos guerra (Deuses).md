@@ -27,3 +27,31 @@ Nem todos foram mortos ou capturados. No meio do caos, da poeira e do sangue rad
 - **O Disfarce Perfeito:** Estes Deuses e Diabos fugitivos vivem agora disfarçados entre a humanidade. Como a Trama está partida, eles não emitem uma aura divina detetável. Parecem humanos, elfos ou anões normais, embora carreguem cicatrizes da sua queda e tenham uma presença perturbadora.
     
 - **O Plano nas Sombras:** Despojados da sua omnipotência e temendo a morte (pois sabem que as suas almas ficariam presas como tempestades errantes), tiveram de aprender a usar a paciência. Fundaram cultos secretos, tornaram-se líderes criminosos, conselheiros reais ou patronos. O seu objetivo final é reunir recursos, infiltrar-se no Círculo do Ébano, libertar os seus irmãos das masmorras e consertar uma Cidade-Santuário para fugirem do planeta antes que o primordial Tharizdun desperte totalmente.
+
+**A Regra de Ouro do Mestre: O Filtro de Domínio**
+
+Basta olhares para o **Domínio / Função Principal** do deus que o jogador mencionou e encaixá-lo numa destas 3 regras:
+
+---
+
+1. 🏛️ **Regra do Monopólio (Deus CAPTURADO)**
+
+- **Que deuses encaixam aqui?** Deuses de **Cura, Luz, Leis, Ordem, Construção, Colheita e Proteção** (ex: _Pelor, Tyr, Gond, Chauntea, Moradin, Corellon Larethian_).
+- **A Lógica do Império:** O Círculo de Ébano não queria destruir o que era útil. O objetivo deles era **estatizar e monopolizar** os serviços públicos.
+- **A Tua Resposta na Mesa:** 👉 _"Está aprisionado nas celas profundas do Reator Divino em Aethelgard. A sua energia é 'ordenhada' para alimentar a medicina, a iluminação pública, as forjas estatais ou a proteção da capital."_
+
+---
+
+2. 💀 **Regra da Ameaça / Destruição (Deus MORTO / CHACINADO)**
+
+- **Que deuses encaixam aqui?** Deuses de **Guerra, Magia Pura, Morte, Elementos Selvagens, Fúria e Tempestades** (ex: _Silvanus, Tempus, Talos, Umberlee, Gruumsh, Kelemvor_).
+- **A Lógica do Império:** Deuses cujo poder era demasiado selvagem, perigoso ou impossível de conter foram **chacinados** na Guerra do Deicídio.
+- **A Tua Resposta na Mesa:** 👉 _"Foi executado durante o Deicídio. O seu corpo deu origem a uma mina de minério arcano (Aço Estígio / Chumbo Órfão) e a ausência da sua vontade deixou o seu domínio 'órfão' e descontrolado no mundo (ex: florestas mutantes, mortos-vivos sem juiz, magia selvagem)."_
+
+---
+
+3. 👁️ **Regra da Sobrevivência (Deus FUGITIVO / DISFARÇADO)**
+
+- **Que deuses encaixam aqui?** Deuses de **Engano, Sombras, Ladrões, Segredos, Illusão, Arquifadas, Diabos e Demónios** (ex: _Mask, Cyric, Lolth, Leira, Asmodeus, Titânia_).
+- **A Lógica do Império:** Entidades que vivem da mentira ou do exílio perceberam a armadilha do Deicídio a tempo. Simularam a própria morte, trancaram os seus planos ou fugiram.
+- **A Tua Resposta na Mesa:** 👉 _"Ninguém sabe ao certo onde está. Alguns dizem que fugiu para o Plano das Sombras/Inferno; outros murmuram que vive disfarçado de mortal entre a população de Aethelgard, a mover as peças do Mercado Negro."_
