@@ -50,3 +50,54 @@ A rota de boticária itinerante de Rhea inclui cinco vilas do vale, mas **Seara-
 
 - **Com a Gui:** A ligação de Rhea a fundos falsos e ao submundo conecta-se naturalmente com a rede de contrabando da Gui.
 - **Com Khaoutis:** O rigor cirúrgico/terrestre do Kit vai contrastar fortemente com a magia fria, mutagénica e inquietante de Khaoutis.
+
+
+
+
+#### **Segredo 1: Os "Abutres" de Tel-Nidan (Agentes do Império)**
+
+- _O que o Kit pensa:_ Acredita que os velhos companheiros continuam a ser pilhadores de estrada de terceira categoria.
+- _A Lore Secreta do Mestre:_ Nos 10 anos pós-guerra, os "Abutres" prosperaram. Tornaram-se numa **unidade de caçadores de recompensas e boticários industriais licenciada pelo Círculo de Ébano**. O trabalho atual deles é precisamente caçar curandeiros ilegais, médicos sem licença (como o Kit) e comunidades nómadas perseguidas (como a caravana de Zola e Tomo).
+
+#### 🩸 **Segredo 2: O Sangue Primordial de Tel-Nidan (Ganhos Práticos / Mecânicos)**
+
+- _Origem:_ A lâmina que cortou a perna do Kit nas ruínas de Tel-Nidan continha amostras de **Sangue Primordial** (uma substância alquímica ancestral pré-deicídio criada no _Sanatório do Primeiro Acordo_).
+- _Ganhos Práticos e Mecânicos para a Ficha do Kit (D&D 5e / 5.5e):_
+    1. **Imunidade Biológica Adquirida (Passiva):** Devido à sobrevivência extrema e à reestruturação celular gerada pela cirurgia de Zola, o Kit ganha **Vantagem em Salvaguardas (** **Saving Throws** **) contra Venenos e Doenças**, além de **Resistência a Dano de Veneno (** **Poison Damage** **)**.
+    2. **Diagnóstico Alquímico e Patológico (Perícia / Exploração):** A sua cicatriz profunda reage ao contacto com toxinas biológicas. Ele ganha **Vantagem em testes de Medicina e Natureza** para identificar a origem exata de venenos, pragas alquímicas ou epidemias disseminadas pelo Círculo de Ébano.
+    3. **Inoculação Cirúrgica (** **Reação Ativa — 1x por Descanso Curto** **):** Ao tratar um aliado contaminado por uma infeção ou veneno, o Kit pode usar uma _Ação Bónus_ para neutralizar o efeito no aliado e absorver temporariamente o resíduo sem sofrer dano, impedindo a contaminação do resto do grupo.
+
+#### 🔮 **Segredo 3: O Verdadeiro Poder do Amuleto d'O Viajante**
+
+- _O que o Kit pensa:_ Considera o amuleto uma mera lembrança sentimental da caravana nómada[9].
+- _A Lore Secreta do Mestre:_ O amuleto prateado é um **estilhaço de um antigo alterador de Trama**.
+    - **Efeito contra a Inquisição:** Emite uma frequência que alinha a Trama e cria uma **Zona Cega de Adivinhação** ao redor do Kit, tornando-o indetetável para as magias de rastreamento do Círculo de Ébano.
+    - **Efeito na Dinâmica com o Khaoutis:** Quando o Kit está ao lado do Khaoutis, o amuleto atua como um **"abafador de sinal" passivo**. Ele enfraquece temporariamente o sinal de Tharizdun na mente do Khaoutis, fazendo com que o Khaoutis sinta uma paz e clareza mental inéditas na presença do Kit.
+
+#### 🩺 **Segredo 4: A Prova contra o Monopólio da Água de Sangue**
+
+- _O que o Kit almeja:_ Tratar dos doentes e feridos nas sombras para salvar vidas humanas[8][10].
+- _A Lore Secreta do Mestre:_ A medicina cirúrgica e limpa do Kit é a prova viva de que a humanidade **não precisa das ampolas estatais de Água de Sangue** para sobreviver. Quando o Círculo de Ébano perceber que um médico de rua está a curar pessoas sem cobrar submissão ou impostos, os "Abutres" serão contratados para o silenciar.
+
+---
+
+### 🎨 **3. Estilo e Manifestação em Jogo (** **Spell Flavor** **)**
+
+- **Cura Pragmática e Visceral:** O Kit não lança feitiços nem faz preces. A sua cura traduz-se em **bisturis prateados, suturas cirúrgicas, cauterização de feridas e cataplasmas de ervas puras**.
+- **Invisibilidade para Entidades Sem Corpo:** Sendo um médico 100% mundano (sem canalização arcana ou divina), ele não emite brilho na Trama, sendo o elemento mais seguro e furtivo do grupo contra possessões espirituais.
+
+---
+
+### 🏘️ **4. Conexões e Ganchos Locais em Seara-Alta**
+
+- **Rhea Vane (A Boticária Tiefling):** O Kit faz negócios discretos com a Rhea no mercado para obter antissépticos concentrados e ervas raras sem passar pelas taxas do Círculo de Ébano.
+- **Robert Allen (O Tanoeiro):** O Kit confia no Robert para esconder os seus suprimentos cirúrgicos em caixas de chumbo quando patrulhas militares revistam a vila.
+- **Velha Martha Green:** A Martha recorre ao Kit em segredo quando alguém na fazenda se magoa gravemente e precisa de pontos sem chamar a atenção dos fiscais do governo.
+
+---
+
+### 🎯 **5. Resumo do Arco de Foco Pessoal (A Mini-Campanha)**
+
+- **Título do Arco:** _Os Abutres de Tel-Nidan & A Dignidade Mortal._
+- **Objetivo em Jogo:** Confrontar o reaparecimento do antigo bando de "Abutres", proteger a caravana de Zola e Tomo da caça imperial e desmascarar a farsa da Água de Sangue.
+- **O Clímax Moral:** No confronto final com o líder do bando que o abandonou em Tel-Nidan, o Kit terá de decidir se usa a sua mestria cirúrgica para salvar a vida do homem que o traiu ou se o deixa colher a consequência da sua própria ganância.

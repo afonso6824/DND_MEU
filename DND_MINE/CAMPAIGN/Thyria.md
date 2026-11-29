@@ -1,6 +1,6 @@
 **Thyria** é um orbe fraturado e decadente, marcado pelo maior e mais audacioso crime da história mortal: **o Deicídio** . Antigamente abençoada e regulada pelo Mar Astral e pelas divindades do panteão, Thyria é hoje um mundo isolado do cosmos, onde o céu perdeu a sua luz divina e a própria realidade é mantida à força através da exploração industrial dos deuses .
 
-
+![[Thyria(4).jpg]]
 
 ### **Os Pilares de Thyria**
 

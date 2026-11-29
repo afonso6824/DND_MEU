@@ -1,0 +1,8 @@
+### **Natureza, Identidade & Filosofia Global**
+
+- **O que é:** A maior rede transnacional de **logística invisível, transporte clandestino e frete pesado** de Thyria [Thyria(3).jpg, Historia da ___.docx]. Não é um grupo de salteadores de estrada nem um bando de assassinos [Historia da ___.docx]; operam como uma corporação de transportes subterrânea, rigorosa e profissional [Historia da ___.docx].
+- **A Filosofia:** **Neutralidade estrita e pragmatismo.** O Sindicato não tem lealdades ideológicas: não quer salvar o mundo como a Resistência, nem quer governar como o Círculo de Ébano [Historia da ___.docx]. O seu lema operacional é simples: _“Se cabe numa rota e o frete está pago, a carga chega.”_ [Historia da ___.docx] Transportam trigo não declarado para camponeses famintos, armas de ferro para rebeldes ou órgãos e artefactos para clientes abastados do Mercado Negro com o mesmo nível de profissionalismo [Diálogo Longo: Memória e Sem Suposições - Google Gemini.pdf, Historia da ___.docx].
+- **A Estrutura Celular Estanque:** Para impedir que a Inquisição desmantele a rede com uma única rusga, o Sindicato funciona por compartimentos rigorosamente isolados [Historia da ___.docx]:
+    - O estafeta de estrada só conhece o armazém de depósito e o ponto de troca.
+    - O barqueiro do rio só conhece o tanoeiro que lhe entrega os barris falsos.
+    - Se um membro for capturado e torturado pelos inquisidores, ele só consegue entregar o elo imediatamente anterior ou posterior da corrente [Diálogo Longo: Memória e Sem Suposições - Google Gemini.pdf, Historia da ___.docx].

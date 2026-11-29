@@ -1,0 +1,6 @@
+O sindicato funciona por hierarquias:
+Temos o líder da organização (ou líderes; estou escrevendo como se fosse a Ylkhi, e ela não sabe quem está no controle de tudo isso), que é a pessoa que comanda tudo.
+Temos os conselheiros, que controlam o comércio de cada cidade. Os conselheiros também são responsáveis por cuidar das empresas legítimas usadas pelo Sindicato como cobertura. Garantem que transportadoras, armazéns e comércios continuem funcionando sem levantar suspeitas. (um contrabandista da cidade X responde ao conselheiro Y, que, por sua vez, responde ao líder de toda a organização.)
+Temos os recrutadores, que, junto com o líder do sindicato (isso não engloba o conselho), são os únicos que sabem a identidade real de cada membro da organização.
+Temos os despachantes, pessoas responsáveis por receber e conferir as mercadorias e, depois, liberá-las para serem distribuídas na cidade. (É aqui que a Ylkhi está atualmente e foi nessa função que ela começou a estudar magia por conta prórpia.)
+Por fim, temos as Mulas, pessoas responsáveis por entregar as encomendas aos compradores. As mulas também são encarregadas de reunir informações para o sindicato, como eles estão nas ruas eles têm mais facilidade para ficarem mais inteirados com o que está acontecendo nas cidades. (Foi aqui que a Ylkhi começou no sindicato.)
