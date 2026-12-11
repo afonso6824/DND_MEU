@@ -11,6 +11,8 @@ O sinal mais alarmante para as divindades foi uma falha na matemática do cosmos
 
 ### 2. A Fadiga de Carga nas Linhas de Ley Fundacionais
 
+^2f0d35
+
 Os Deuses e Diabos controlam a grelha invisível de energia que injeta estabilidade no Plano Material — as Linhas de Ley profundas. Eles começaram a notar uma "fadiga de material" invisível a olho nu.
 
 - **A Causa:** A Fenda, ao fazer pressão por baixo, estava a sobrecarregar os canais de energia. Para quem vivia no Plano Material ou na Feywild, a magia continuava a funcionar normalmente, mas os "geradores" arcanos dos Deuses mostravam que a estrutura estava a fazer o triplo do esforço mecânico para manter a gravidade, o tempo e a física linear a funcionar. Era uma questão de tempo até a grelha estalar por completo, mas por fora tudo parecia calmo.
@@ -28,6 +30,8 @@ Sendo arquitetos focados na eficiência e na ordem, as divindades decidiram não
 
 
 ## O INCIDENTE DE OCULAR
+
+^65af9c
 
 ### O Local: As Raízes de Ferro (O Selo da Dawn War)
 
@@ -66,6 +70,8 @@ GANCHO : Estilhaço de vidro perdido no plano material ou num dos anjos / deuses
 Antes de os Deuses tomarem a decisão extrema de se aliarem aos seus arqui-inimigos (os Diabos) e de criarem um plano para liquefazer a humanidade, a reação lógica de qualquer governante seria tentar uma **coligação universal**. Eles tentaram avisar toda a gente. <span style="color:rgb(255, 0, 0)">O problema foi a arrogância e a natureza de cada plano.<br>Eles enviaram emissarios para falar com (TITANIA ? a lider das arquifadas) e com (LIDER dos DEMONIOS/SHADOWFELL) e posteriormente com (ASMODEUS ?? LIDER DOS DIABOS / 9 infernos) ver depois nos planos existentes quais planos eles governam</span>
 
 ### A Reação das Arquifadas: Desconfiança e Ceticismo
+
+^67cc5a
 
 Quando os Deuses abordaram os governantes da `[[Feywild]]`, a resposta foi uma mistura de riso e desdém.
 

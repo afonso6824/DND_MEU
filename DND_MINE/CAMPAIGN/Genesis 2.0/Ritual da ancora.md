@@ -1,6 +1,6 @@
 ### O Criador: O Primeiro Arquiteto
 
-O ritual não foi criado por um comité, mas sim pela mente mais brilhante e implacável do Círculo do Ébano: um Arquimago conhecido apenas como **O Primeiro Arquiteto** (podes dar-lhe um nome específico como _Ignis Vane_ ou _Kaelen o Herege_). Enquanto os outros magos estudavam como o Prisma disparava energia para fora, ele foi o único a perceber que as Leis da Magia são recíprocas. Se um tubo pode empurrar água, também a pode sugar. Ele passou um ano em segredo a desenhar uma equação geométrica capaz de inverter o motor de Ouro Celestial e Ferro Estígio.
+O ritual não foi criado por um comité, mas sim pela mente mais brilhante e implacável do Círculo do Ébano: um Arquimago conhecido apenas como **O Primeiro Arquiteto** (podes dar-lhe um nome específico como _Ignis Vane_). Enquanto os outros magos estudavam como o Prisma disparava energia para fora, ele foi o único a perceber que as Leis da Magia são recíprocas. Se um tubo pode empurrar água, também a pode sugar. Ele passou um ano em segredo a desenhar uma equação geométrica capaz de inverter o motor de Ouro Celestial e Ferro Estígio.
 
 ### 🩸 Os Materiais Usados
 

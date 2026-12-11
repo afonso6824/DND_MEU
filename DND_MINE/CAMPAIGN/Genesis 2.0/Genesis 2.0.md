@@ -1,8 +1,10 @@
-
+ 
 
 O Projeto Gênesis 2.0 era uma operação cirúrgica dividida em três passos mecânicos perfeitamente delineados no Códice:
 
 ### Fase A: A Semente Astral (A Incubadora Secreta)
+
+^6fc854
 
 As Entidades isolaram uma vasta área de vácuo neutro no `[[Mar Astral]]`, utilizando-a como um estaleiro de construção à porta fechada.
 

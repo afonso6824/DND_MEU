@@ -101,3 +101,13 @@ A rota de boticária itinerante de Rhea inclui cinco vilas do vale, mas **Seara-
 - **Título do Arco:** _Os Abutres de Tel-Nidan & A Dignidade Mortal._
 - **Objetivo em Jogo:** Confrontar o reaparecimento do antigo bando de "Abutres", proteger a caravana de Zola e Tomo da caça imperial e desmascarar a farsa da Água de Sangue.
 - **O Clímax Moral:** No confronto final com o líder do bando que o abandonou em Tel-Nidan, o Kit terá de decidir se usa a sua mestria cirúrgica para salvar a vida do homem que o traiu ou se o deixa colher a consequência da sua própria ganância.
+
+#### . Regra Especial: O Amuleto junto do Khaoutis (Para adicionar na nota do Kit / Khaoutis)
+
+- **O Efeito Abafador (`3 m` a `4,5 m` de distância):** Sempre que o **Kit** estiver ao lado do **Khaoutis** (a menos de `4,5 m`), o Amuleto d'O Viajante abafa o sinal de `[[Tharizdun]]`:
+    
+    1. O Khaoutis sente uma clareza mental rara (os sussurros e impulsos do Vazio calam-se);
+        
+    2. Se o Khaoutis precisar de fazer um _Saving Throw_ de Sabedoria para resistir a ordens de Tharizdun ou à corrosão da fenda enquanto está junto do Kit, ganha **vantagem** no teste;
+        
+    3. **Risco Oculto:** Se o Kit e o Khaoutis forem separados à força (ou se o amuleto for removido/quebrado), o sinal de Tharizdun regressa em choque súbito na mente do Khaoutis.

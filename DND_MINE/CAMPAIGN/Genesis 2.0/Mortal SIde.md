@@ -78,7 +78,7 @@ Quando os Arquimagos abriram o Prisma de Calibração e descobriram a junção d
 
 ### A Falsificação de Dados (A Semente da Paranóia)
 
-Com a ajuda dos Reis, o Círculo do Ébano usou a torre do Prisma para injetar **relatórios de diagnóstico falsos**diretamente na rede de comunicação divina e infernal, alimentando os piores medos de cada fação:
+Com a ajuda dos Reis, o Círculo do Ébano usou a torre do Prisma para injetar **relatórios de diagnóstico falsos** diretamente na rede de comunicação divina e infernal, alimentando os piores medos de cada fação:
 
 - **A Mensagem Injetada para o Mar Astral (Deuses):** Os magos forjaram um código que indicava que o _Ferro Estígio_ estava a ser recalibrado secretamente. O falso relatório sugeria que os Diabos planeavam desviar 50% do "combustível de almas" para os Nove Infernos, enfraquecendo o portal dos Deuses e roubando o poder para si mesmos no Novo Mundo.
     

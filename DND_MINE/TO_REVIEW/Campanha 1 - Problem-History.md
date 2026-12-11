@@ -4,18 +4,7 @@
 
 Este documento serve como o compêndio oficial de worldbuilding para a Campanha 1. Aqui encontram-se estruturadas todas as engrenagens mecânicas, logísticas e históricas que moldam o cenário, garantindo a coesão absoluta da narrativa e eliminando qualquer risco de incoerência interna.
 
-## 1. A Realidade Cósmica e o Projeto Gênesis 2.0
 
-No início dos tempos, durante a Guerra da Alvorada (Dawn War), uma aliança frágil e desesperada entre as várias Entidades (Deuses, Diabos, Lordes Demónios e Arquifadas) lutou unida para estabilizar o universo contra os Primordiais do caos. O líder dos Primordiais, ao antever a sua derrota, cravou o Fuso do Vazio no ponto mais profundo da Trama (Weave), rasgando a malha do Plano Material e criando um buraco direto para o nada absoluto. Em pânico, as Entidades cauterizaram a ferida com um "penso rápido" de energia pura combinado. No entanto, milénios depois, as Entidades descobriram que este penso cósmico estava a ceder de forma terminal e irreversível.
-
-Como todas as Entidades dependem de forma absoluta da adoração, fé e energia das almas mortais para manterem a sua própria existência e domínios, a implosão do Plano Material significaria a extinção de todo o cosmos. Perante isto, os maiores inimigos do multiverso assinaram secretamente o Tratado do Novo Mundo, dando início ao Projeto Gênesis 2.0.
-
-- O Plano: Isolar uma vasta região neutra no Mar Astral e unir as forças de todas as fações planares para construir uma megaestrutura cósmica: o Plano Material 2.0, um universo embrião geometricamente perfeito e imune ao colapso.
-    
-- A Equação Sombria: Para estabilizar a massa física do Novo Mundo e abrir portais de transmutação dimensional massivos, a física cósmica exigia uma quantidade monumental de essência espiritual concentrada. A matemática das Entidades era implacável: as almas de 99% da humanidade viva teriam de ser liquefeitas e derretidas como combustível de fundação. Apenas 1% da população (as linhagens mais submissas e puras) receberia runas protetoras para cruzar os portais a pé e repovoar o jardim das divindades.
-    
-- A Cauterização: Assim que o último mortal do grupo dos 1% cruzasse o portal, as Entidades detonariam o Plano Material antigo, colapsando-o sobre si mesmo para selar a fenda do Vazio permanentemente do lado de fora.
-    
 
   
 
@@ -31,19 +20,6 @@ Os antigos Arquimagos humanos descobriram os preparativos logísticos do Projeto
 
   
 
-## 3. O Teatro de Guerra e a Arma Secreta
-
-Para executar o seu plano, as Entidades exigiam infraestrutura física na Terra. Elas ordenaram ao Alto Clero e aos Arquimagos mortais a construção de Cidades-Santuário equipadas com Pilares de Condução (que funcionavam secretamente como Sifões de Almas). O epicentro logístico deste projeto situava-se no Vale de Shara-Kesh (conhecido hoje como A Cicatriz do Mundo), onde estava concentrado o Portal da Alvorada Nova central.
-
-Os líderes mortais, liderados pelo Círculo de Ébano, usaram a paranoia mútua das Entidades a seu favor. Enviaram falsos relatórios cruzados aos Deuses e aos Infernais, alegando que a fação rival ia ativar o portal mais cedo para reivindicar o monopólio das almas. O pânico instalou-se no cosmos e todas as forças planares mobilizaram as suas verdadeiras manifestações cósmicas para o vale, gerando a maior e mais violenta guerra de desgaste da história do multiverso.
-
-Escondidos nas profundezas subterrâneas de Shara-Kesh, mesmo por baixo do fogo cruzado, os magos construíram em segredo absoluto a sua obra-prima: O Cadinho de Carne (The Flesh-Anchor Lattice).
-
-- A Mecânica da Arma: O Cadinho de Carne fundia feitiços de Ressurreição Verdadeira invertidos com a energia elemental bruta e anti-divina herdada dos Primordiais no núcleo da terra. As próprias veias de minério do vale foram transformadas em circuitos arcanos ligados ao gatilho central: O Fuso Telúrico.
-    
-- O Disparo: Quando os exércitos divinos e infernais estavam exaustos e concentrados acima do vale, o Círculo de Ébano ativou o Fuso Telúrico. A arma disparou uma onda de choque invisível de polaridade planar inversa para os céus. Ao atingir as Entidades, o pulso injetou código biológico corrupto nas suas essências, arrancando-as do plano conceptual e forçando-as a condensar-se em corpos de carne mortal, vulneráveis e frágeis.
-    
-- A Consequência Arcana: O disparo exigiu tanta energia telúrica que a Trama da Magia estalou sob a tensão extrema, derretendo os nós arcanos mundiais e transformando toda a magia do Plano Material na substância mutogénica e instável que é a Wild Magic.
     
 
   

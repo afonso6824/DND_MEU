@@ -16,7 +16,9 @@ mercado da cidade
 facçoes e quem faz parte. / sindicato
 
 
-will o wisp e polthergeist ficha
+will o wisp e polthergeist ficha e historia escrita
+
+passar a limpo tudo no gemini
 
 
 
